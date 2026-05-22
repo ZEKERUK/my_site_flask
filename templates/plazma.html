@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Плазма и её свойства</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/dark_theme.css') }}">
+    <link rel="icon" type="image/x-icon" href="C:/projects/styles_of_SW/static/arts/favicon.ico">
+</head>
+<body>
+
+<div class="container">
+
+  <div class="sticky-block-high"><button id="themeToggle" class="theme"><a class="a">Переключить тему</a></button><button class="btn"><a class="a" href="{{ url_for('home') }}">На главную</a></button><button class="btn"><a class="a" href="{{ url_for('history_of_plazma') }}">К истории</a></button><button class="btn"><a class="a" href="{{ url_for('plazma_in_space') }}">Плазма в мире</a></button></div>
+<div class="pusto">
+
+
+
+<p class="blok">Плазма — это состояние вещества, при котором <b><a href="#ion" class="button" class="start">ионы</a></b> и свободные электроны находятся в <b><a href="#ionization" class="button" class="start">ионизованном</a></b> состоянии и существует равновесие между положительно заряженными ионами и электронами (свойство <b><a href="#popup" class="button" class="start">квазинейтральности</a></b>). Она обладает уникальными свойствами, такими как возможность поддерживать <b><a href="#el_pole" class="button" class="start">электрическое поле</a></b>, генерировать <b><a href="#izluchenie" class="button" class="start">излучение</a></b>, подвергаться <b><a href="#magnetic_config" class="button" class="start">магнитной конфигурации</a></b>, а также участвовать в химических реакциях.</p>
+
+<div class="ioni"><p class="shapka1">Разновидности плазмы по ионизированности</p><br>
+<p><span class="spas"><a href="#weak_ionization" class="button">Слабоионизированная</a></span>
+<span class="spas"><a href="#medium_ionization" class="button">Умеренноионизированная</a></span>
+<span class="spas"><a href="#strong_ionization" class="button">Сильноионизированная</a></span></p></div>
+<div class="temp"><p class="shapka2">Разновидности плазмы по температуре</p><br>
+<span class="spas"><a href="#low_temp" class="button">Низкотемпературная</a></span>
+<span class="spas"><a href="#high_temp" class="button">Высокотемпературная</a></span></div>
+
+<p id="kwargluon">Отдельно стоит выделить кварк‑глюонную плазму. Это состояние вещества похоже на обычную плазму, но в данном случае вещество нагревается настолько сильно, что <b><a href="#proton" class="button" class="start">протоны</a></b> и <b><a href="#neitron" class="button" class="start">нейтроны</a></b> распадаются на <b><a href="#kwark" class="button" class="start">кварки</a></b> и <b><a href="#gluon" class="button" class="start">глюоны</a></b>.</p>
+
+
+
+<div class="svo-va"><p class="shapka3">Свойства плазмы</p><br>
+<span class="spas"><a  href="#kwazneitrl" class="button">Квазинейтральность</a></span>
+<span class="spas"><a href="#high_elctro" class="button">Высокая электропроводность</a></span>
+<span class="spas"><a href="#kollectiv" class="button">Коллективность процессов</a></span><br><br>
+<span class="spas"><a href="#chuv" class="button">Чувствительность к элекромагнитным полям</a></span></div>
+<div class="nevid"></div>
+
+
+<div id="high_temp" class="overlay"><div class="popup"  align="center"><h2>
+    Высокая температура</h2><a class="close" href="#">&times;</a><div class="content">
+        Более 1млн градусов по Кельвину</div></div></div>
+
+<div id="low_temp" class="overlay"><div class="popup"  align="center"><h2>Низкая температура</h2><a class="close" href="#">&times;</a><div class="content">Менее 1млн градусов по Кельвину</div></div></div>
+
+<div id="weak_ionization" class="overlay"><div class="popup"  align="center"><h2>Слабая ионизация</h2><a class="close" href="#">&times;</a><div class="content"><br>Ионизировано менее 1% частиц.</div></div></div>
+
+<div id="medium_ionization" class="overlay"><div class="popup"  align="center"><h2>Умеренная ионизация</h2><a class="close" href="#">&times;</a><div class="content"><br>Ионизировано менее 100% частиц.</div></div></div>
+
+<div id="strong_ionization" class="overlay"><div class="popup"  align="center"><h2>Сильная ионизация</h2><a class="close" href="#">&times;</a><div class="content"><br>Ионизировано около 100% частиц.</div></div></div>
+
+<div id="popup" class="overlay"><div class="popup"  align="center"><h2>Квазинейтральность</h2><a class="close" href="#">&times;</a><div class="content"><br>Приблизительное равенство концентрации положительно и отрицательно заряженных частиц. 
+    При достаточно малых объемах (например при сфере дебаевского радиуса) оно может нарушаться.</div></div></div>
+
+<div id="ionization" class="overlay"><div class="popup"  align="center"><h2>Ионизация</h2><a class="close" href="#">&times;</a><div class="content"><br>Процесс преобразования нейтральный атомов в ионы и образование свободных электронов</div></div></div>
+
+<div id="el_pole" class="overlay"><div class="popup" align="center"><h2>Электрическое поле</h2><a class="close" href="#">&times;</a><div class="content"><br>
+    Вид материи, который окружает каждый электрический заряд, а также возникает при наличии изменяющегося во времени магнитного поля, и оказывает силовое воздействие на все покоящиеся заряды, притягивая или отталкивая их</div></div></div>
+
+<div id="ion" class="overlay"><div class="popup"  align="center"><h2>Ион</h2><a class="close" href="#">&times;</a><div class="content"><br>Положительно или отрицательно заряженный атом</div></div></div>
+
+<div id="magnetic_config" class="overlay"><div class="popup"  align="center"><h2>Магнитная конфигурация</h2><a class="close" href="#">&times;</a><div class="content"><br>
+    Пространственное распределение и форма магнитных силовых линий, создаваемых источниками (токами, постоянными магнитами, намагниченными телами)</div></div></div>
+
+<div id="izluchenie" class="overlay"><div class="popup" align="center"><h2>Излучение</h2><a class="close" href="#">&times;</a><div class="content"><br>Передача энергии в форме волн или частиц через пространство или через материальную среду</dib></div></div>
+
+<div id="proton" class="overlay"><div class="popup" align="center"><h2>Протон</h2><a class="close" href="#">&times;</a><div class="content"><br>Элементарная частица, содрежащая в себе положительный заряд. Протоны являются важным элементом атомных ядер</dib></div></div>
+
+<div id="neitron" class="overlay"><div class="popup" align="center"><h2>Нейтрон</h2><a class="close" href="#">&times;</a><div class="content"><br>Элементарная частица, содрежащая в себе нейтральный заряд. Нейтроны являются важным элементом атомных ядер</dib></div></div>
+
+<div id="kwark" class="overlay"><div class="popup" align="center"><h2>Кварк</h2><a class="close" href="#">&times;</a><div class="content"><br>
+    фундаментальная составляющая материи, поэтому он сам по себе не состоит из чего-то другого. Он обладают массой, электрическим зарядом (±1/3 или ±2/3) и тем, что мы называем «цветовым» зарядом: зеленым, красным, синим. Цветовой заряд - 
+    это исключительно условное обозначение, непосредственно цвета там нет.</dib></div></div>
+
+<div id="gluon" class="overlay"><div class="popup" align="center"><h2>Глюон</h2><a class="close" href="#">&times;</a><div class="content"><br>Является безмассовой частицей как и фотон, однако вместо электромагнитного взаимодействия является переносчиком сильного взаимодействия.</dib></div></div>
+
+<div id="kwazneitrl" class="overlay"><div class="popup"  align="center"><h2>Квазинейтральность</h2><a class="close" href="#">&times;</a><div class="content"><br>
+    приблизительное равенство концентрации положительно и отрицательно заряженных частиц. При достаточно малых объемах (порядка <a href="#deb_rad" class="button">сферы дебаевского радиуса</a>) оно может нарушаться.</div></div></div>
+
+<div id="high_elctro" class="overlay"><div class="popup"  align="center"><h2>Высокая электропроводность</h2><a class="close" href="#">&times;</a><div class="content"><br>Благодаря свободе частиц плазма обладает невероятной электропроводностью. 
+    Электропроводность плазмы будет напрямую зависеть от её температуры и степении <a href="#ionization" class="button" class="start">ионизации</a></div></div></div>
+
+<div id="deb_rad" class="overlay"><div class="popup"  align="center"><h2>Дебаевский радиус</h2><a class="close" href="#">&times;</a><div class="content"><br>
+    Расстояние, на которое распространяется действие электрического поля отдельного заряда в квазинейтральной среде<br><a  href="#kwazneitrl" class="button">Вернуться к квазинейтральности</a></div></div></div>
+
+<div id="ionization" class="overlay"><div class="popup"  align="center"><h2>Ионизация</h2><a class="close" href="#">&times;</a><div class="content"><br>
+    Процесс преобразования нейтральный атомов в ионы и образование свободных электронов<br><a href="#high_elctro" class="button">Вернуться к электропроводности</a></div></div></div>
+
+<div id="kollectiv" class="overlay"><div class="popup"  align="center"><h2>Коллективность процессов</h2><a class="close" href="#">&times;</a><dib class="content"><br>
+    Это фундаментальное свойство плазмы, при котором заряженные частицы (электроны и ионы) взаимодействуют не только друг с другом при прямых столкновениях, но и совместно реагируют на электрические и магнитные поля, создаваемые совокупностью всех остальных частиц. </div></div></div>
+
+<div id="chuv" class="overlay"><div class="popup"  align="center"><h2>Чувствительность к элекромагнитным полям</h2><a class="close" href="#">&times;</a><dib class="content"><br>Из-за своей ионизированности плазма крайне чувствительна к воздействию электромагнитных полей</div></div></div>
+
+</div>
+</div>
+
+
+
+<script>document.addEventListener('DOMContentLoaded', function() {
+    const themeToggle = document.getElementById('themeToggle');
+
+    // Проверяем сохранённую тему в localStorage
+    const savedTheme = localStorage.getItem('site-theme-plazma');
+    if (savedTheme) {
+        document.body.className = savedTheme;
+    } else {
+        // Если темы нет в localStorage, проверяем предпочтения ОС
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.body.className = 'dark-theme-plazma';
+        }
+    }
+
+    // Обработчик клика для смены темы
+    themeToggle.addEventListener('click', function() {
+        if (document.body.classList.contains('light-theme-plazma')) {
+            document.body.classList.remove('light-theme-plazma');
+            document.body.classList.add('dark-theme-plazma');
+            localStorage.setItem('site-theme-plazma', 'dark-theme-plazma');
+        } else {
+            document.body.classList.remove('dark-theme-plazma');
+            document.body .classList.add('light-theme-plazma');
+            localStorage.setItem('site-theme-plazma', 'light-theme-plazma');
+        }
+    });
+});
+</script>
+</body>
+<footer>
+
+</footer>
+</html>

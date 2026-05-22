@@ -1,0 +1,588 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+.nevid{
+  background-color: rgb(0,0,0,0);
+  height: 200px;
+}
+
+
+.pusto{
+  height: 100%;
+  width: 55%;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 0px;
+  padding-top: 50px;
+  padding-bottom: 45px;
+  margin-bottom: 15px;
+  margin-bottom: -2500px
+
+}
+.start, a.start{
+  text-decoration:underline;
+  text-decoration-color: #000000;
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-style:normal;
+}
+
+.start:hover, a.start:hover, b{
+  border-radius:10px;
+  padding: 2px;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  font-style:normal;
+}
+
+
+
+
+ 
+/* Стили фона (перекрытие) */
+.overlay {
+    position:fixed;
+    top: 0; bottom: 0; left: 0; right: 0;
+    background: rgba(0, 0, 0, 0.450);
+    visibility: hidden;
+    opacity: 1;
+    transition: opacity 0.5s;
+    backdrop-filter: blur(5px);
+}
+/* Показываем окно при переходе по ссылке */
+.overlay:target {
+    visibility: visible;
+    opacity: 1;
+    z-index: 999;
+}
+/* Стили самого окна */
+.popup {
+  width: 800px;
+  padding: 20px;
+  border-radius: 10px;
+  position: relative;
+  margin: 10% auto;
+  font-size: 25px;
+}
+/* Кнопка закрытия */
+.close {
+    position: absolute;
+    top: 10px; right: 20px;
+    text-decoration: none;
+    color: #000000;
+    background-color: rgb(145, 145, 145);
+    width: 25px;
+}
+.close:hover{
+  color:rgb(255, 255, 255);
+  background-color: black;
+}
+dialog {
+    border: none;
+    border-radius: 8px;
+    padding: 20px;
+}
+dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+.kart{
+    background-color:rgb(121, 136, 248);
+    width: auto;
+    height: 120px;
+    padding-top: 25px;
+    padding-left: 10%;
+    font-size: 50px;
+}
+#verh{
+    color: black;
+}
+
+.boxed-text {
+    border: 2px solid currentColor;
+    padding: 15px;
+    margin-top: 20px;
+}
+.ho{
+  color:#fff;
+  text-align:center;
+  font-size: 30px;
+  font-family:'Times New Roman', Times, serif;
+  font-style:normal;
+
+
+  text-transform:lowercase;
+  word-spacing: 2px;
+  letter-spacing: 1px;
+}
+.block, .blok{
+  background-color: rgba(202, 149, 113, 0.6);
+
+  width: 800px;
+  font-weight: bold;
+  margin-top: 5%;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius:35px;
+  font-size: 25px;
+  text-align: justify;
+  padding-left: 12px;
+  padding-right: 12px;
+  padding-bottom: 15px;
+  padding-top: 12px;
+  text-indent: 5%;
+}
+.blok{
+  height: auto;
+}
+.block{
+  height: 940px;
+}
+.shapka{
+  background-color: rgba(255, 245, 178, 0.5);
+  height: auto;
+  width: 600px;
+  margin-top: 5%;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 1.0%;
+  border-radius:35px;
+  font-size: 25px;
+  text-align: justify;
+  padding-left: 12px;
+  padding-right: 12px;
+  padding-bottom: 15px;
+  padding-top: 12px;
+  text-indent: 5%;
+  font-weight: bold;
+}
+
+.shapka1, .shapka2, .shapka3{
+  background-color:rgba(212, 165, 146, 0.43);
+  height: 30px;
+  font-weight: bold;
+  margin-top: 5%;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 1.0%;
+  border-radius:35px;
+  font-size: 25px;
+  text-align: justify;
+  padding-left: 12px;
+  padding-right: 12px;
+  padding-bottom: 20px;
+  padding-top: 10px;
+  text-indent: 5%;
+}
+
+.shapka1{
+  width: 630px;
+}
+.shapka2{
+  width: 530px;
+}
+.shapka3{
+  margin-left: 360px;
+  width: 250px;
+}
+.spas{
+  background-color: rgba(183, 164, 230, 0.5);
+
+  width: 800px;
+
+  margin-top: 5%;
+  margin-left:auto;
+  margin-right:auto;
+  border-radius:35px;
+  font-size: 25px;
+  text-align: justify;
+  padding-left: 15px;
+  padding-right: 12px;
+  padding-bottom: 15px;
+  padding-top: 12px;
+  font-weight: bolder;
+}
+#spas{
+  background-color: rgb(164, 139, 222);
+
+  width: 800px;
+  border: 4px solid rgb(0, 0, 0);
+  margin-top: 5%;
+  margin-left: auto;
+  margin-right: auto;
+  font-weight:400;
+  border-radius:35px;
+  font-size: 25px;
+  text-align: justify;
+  padding-left: 12px;
+  padding-right: 12px;
+  padding-bottom: 15px;
+  padding-top: 12px;
+}
+.spa{
+  background-color: rgba(255, 239, 183, 0.43);
+  min-height: 140px;
+  max-height: auto;
+  width: 1040px;
+  margin-top: 2.5%;
+  margin-left:auto;
+  margin-right:auto;
+  font-weight:700;
+  border-radius:35px;
+  font-size: 36px;
+  text-align: justify;
+  padding-left: 45px;
+  padding-right: 12px;
+  padding-bottom: 15px;
+  padding-top: 12px;
+  text-indent: 12px;
+
+}
+
+.temp, .ioni, .svo-va{
+  background-color: rgba(0, 0, 0, 0);
+
+  border: 4px solid rgb(0, 0, 0, 0);
+  margin-top: 2.5%;
+  margin-left: auto;
+  margin-right: auto;
+  font-weight:400;
+  border-radius:35px;
+  font-size: 25px;
+  text-align: justify;
+}
+.temp{
+  width: 650px;
+  height: 200px;
+}
+.ioni{
+  width: 1050px;
+  height: 200px;
+}
+.svo-va{
+  width: 1100px;
+  height: 400px;
+}
+.high_temp, .low_temp{
+  background-color: rgb(164, 139, 222);
+
+  width: 800px;
+  margin-top: 5%;
+  margin-left: auto;
+  margin-right: auto;
+  font-weight:400;
+  border-radius:35px;
+  font-size: 25px;
+  text-align: justify;
+  padding-left: 15px;
+  padding-right: 12px;
+  padding-bottom: 15px;
+  padding-top: 12px;
+}
+span:hover{
+  color:#33075e;
+  background-color:  rgb(138, 237, 123);
+  transition: background-color 1s ease, color 1s ease;
+}
+
+a.button:hover{
+  text-decoration:underline;
+  text-decoration-style:double;
+}
+span#spas:hover{
+  color:#33075e;
+  background-color:  rgb(138, 237, 123);
+}
+
+
+#kwargluon{
+  background-color:rgba(255, 72, 72, 0.5);
+  height: auto;
+  width: 800px;
+  font-weight: bold;
+  margin-top: 4%;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius:35px;
+  font-size: 25px;
+  text-align: justify;
+  padding-left: 12px;
+  padding-right: 12px;
+  padding-bottom: 15px;
+  padding-top: 12px;
+  text-indent: 5%;
+}
+
+
+
+.spisok{
+  background-color: rgb(88, 159, 154);
+
+  width: 500px;
+  border: 4px solid rgb(0, 0, 0);
+  margin-top: 2.5%;
+  margin-left: auto;
+  margin-right: auto;
+  font-weight:400;
+  border-radius:35px;
+  font-size: 25px;
+  text-align: justify;
+  padding-left: 55px;
+  padding-right: 12px;
+  padding-bottom: 15px;
+  padding-top: 12px;
+  text-indent: 12px;
+}
+
+
+#spisok1{
+  background-color: rgb(0, 0, 0, 0 );
+
+  width: 400px;
+  border: 4px solid rgb(0, 0, 0);
+  margin-top: 2.5%;
+  font-weight:400;
+  border-radius:35px;
+  font-size: 25px;
+  text-align: justify;
+  padding-left: 55px;
+  padding-right: 12px;
+  padding-bottom: 15px;
+  padding-top: 12px;
+  text-indent: 12px;
+}
+#spisok1:hover{
+  background-color: rgb(0, 0, 0, 0 );
+  height:500px;
+  width: 400px;
+  border: 4px solid rgb(0, 0, 0);
+  margin-top: 2.5%;
+  font-weight:400;
+  border-radius:35px;
+  font-size: 25px;
+  text-align: justify;
+  padding-left: 55px;
+  padding-right: 12px;
+  padding-bottom: 15px;
+  padding-top: 12px;
+  text-indent: 12px;
+  opacity: 1;
+}
+
+#spisok2{
+  background-color: hsla(0, 0, 0, 0 );
+
+  width: 400px;
+  border: 4px solid rgb(0, 0, 0);
+  margin-top: 2.5%;
+  font-weight:400;
+  border-radius:35px;
+  font-size: 25px;
+  text-align: justify;
+  padding-left: 55px;
+  padding-right: 12px;
+  padding-bottom: 15px;
+  padding-top: 12px;
+  text-indent: 12px;
+
+}
+#spisok2:hover{
+
+  background-color: hsla(0, 0, 0, 0 );
+  height:500px;
+  width: 400px;
+  border: 4px solid rgb(0, 0, 0);
+  margin-top: 2.5%;
+  font-weight:400;
+  border-radius:35px;
+  font-size: 25px;
+  text-align: justify;
+  padding-left: 55px;
+  padding-right: 12px;
+  padding-bottom: 15px;
+  padding-top: 12px;
+  text-indent: 12px;
+  opacity: 1;
+}
+
+#end{
+  background-color: rgba(220, 160, 113, 0.653);
+
+  width: 450px;
+  margin-top: 180px;
+  margin-left: 80.0%;
+  margin-right:0px;
+  margin-bottom: 10px;
+  font-weight:400;
+  border-radius:35px;
+  font-size: 25px;
+  text-align: justify;
+  padding-left: 15px;
+  padding-right: 12px;
+  padding-bottom: 15px;
+  padding-top: 12px;
+}
+.spisok5{
+
+  height: auto;
+  width: 500px;
+  background-color: rgb(145, 145, 145, 0.5);
+  margin-top: 5%;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 2%;
+  border-radius:35px;
+  font-size: 45px;
+  text-align: justify;
+  padding-bottom: 15px;
+  text-indent: 5%;
+}
+#spisok1, #spisok2{
+  background-color:rgb(88, 159, 154, 0);
+  height: auto;
+  width: auto;
+
+  margin-top: 5%;
+  margin-left: 10px;
+  margin-right: 10px;
+  margin-bottom: 10%;
+  border-radius:10px;
+  font-size: 30px;
+  text-align: justify;
+  padding: 3px;
+  text-indent: 5%;
+}
+
+#spisok1_2_mod{
+  height: auto;
+  width: auto;
+  border: 4px solid rgb(255, 0, 0, 0);
+  padding-left: 0px;
+  padding-right: 30px;
+}
+
+.shapka_h, .shapka_n, .shapka_a, .shapka_b{
+  background-color:rgba(212, 165, 146, 0.43);
+  height: 30px;
+
+  font-weight:900;
+  margin-top: 5%;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 0.5%;
+  border-radius:35px;
+  font-size: 35px;
+  text-align: justify;
+  padding-left: 80px;
+  padding-right: 80px;
+  padding-bottom: 25px;
+  padding-top: 15px;
+  text-indent: 5%;
+}
+.shapka_h{
+  width: 400px;
+}
+.shapka_n{
+  width: 350px;
+}
+.shapka_a{
+  width: 530px;
+}
+
+.block_1, .block_2{
+  height: auto;
+  width: 800px;
+  background-color: rgba(145, 145, 145, 0.694);
+  margin-top: 5%;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 2%;
+  border-radius:35px;
+  font-size: 25px;
+  text-align: justify;
+  padding-bottom: 15px;
+  text-indent: 5%;
+  padding-left: 10px;
+  padding-right: 10px;
+  font-weight: bold;
+}
+.shapka_b, .shapka_c, .shapka_d, .shapka_e{
+  height: auto;
+  width: 1000px;
+  font-weight:600;
+  margin-top: 5%;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 0.5%;
+  border-radius:35px;
+  font-size: 25px;
+  text-align: justify;
+  padding-left: 80px;
+  padding-right: 80px;
+  padding-bottom: 25px;
+  padding-top: 15px;
+  text-indent: 5%;
+}
+
+.shapka_b{
+  background-color:rgba(124, 103, 97, 0.700);
+}
+
+.shapka_c{
+  background-color:rgba(98, 101, 123, 0.700);
+}
+
+.shapka_d{
+  background-color:rgba(168, 137, 85, 0.700);
+}
+
+.shapka_e{
+  background-color:rgba(114, 168, 85, 0.608);
+}
+
+.plazmaprom{
+  margin-top: 100px;
+  margin-left: auto;
+  margin-right: auto;
+height: 0px;
+width: 1100px;
+}
+
+.shapka_med{
+  width: 270px;
+  background-color:rgba(44, 51, 191, 0.608);
+  height: auto;
+
+  font-weight:900;
+  margin-top: 5%;
+  margin-left: 50%;
+  margin-right: 50%;
+  margin-bottom: 0.5%;
+  border-radius:35px;
+  font-size: 25px;
+  text-align: justify;
+  padding-left: 80px;
+  padding-right: 80px;
+  padding-bottom: 25px;
+  padding-top: 15px;
+  text-indent: 5%;
+}
+
+.shapka_elec{
+  width: 330px;
+  background-color:rgba(44, 51, 191, 0.608);
+  height: auto;
+
+  font-weight:900;
+  margin-top: 5%;
+  margin-left: 50%;
+  margin-right: 50%;
+  margin-bottom: 0.5%;
+  border-radius:35px;
+  font-size: 25px;
+  text-align: justify;
+  padding-left: 80px;
+  padding-right: 80px;
+  padding-bottom: 25px;
+  padding-top: 15px;
+  text-indent: 5%;
+}

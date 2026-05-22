@@ -1,0 +1,242 @@
+/* Базовые стили и переменные для светлой темы */
+.light-theme-home, .light-theme-plazma, .light-theme-svo, .light-theme-space{
+    --bg-color: #84d6ed;
+    --text-color: #000000;
+    --link-color: #000000;
+    --link-visited-color: #000000;
+    --link-hover-color: #000000;
+    --btn-bg: #e9ecef;
+    --btn-text: #333333;
+    --primary-btn-bg: #007bff;
+    --primary-btn-text: white;
+    --popup-color: rgb(163, 163, 163);
+    --spanhover-color: rgb(255, 255, 255);
+    --spanspashover-color: rgb(255, 255, 255);
+    --spas-border: rgb(0, 0, 0);
+    --bhover-backcolor: rgb(255, 255, 255);
+    --start-color: rgb(0, 0, 0);
+    --start-hover: rgb(255, 56, 56);
+
+
+}
+/* Тёмная тема — переопределение переменных */
+.dark-theme-home, .dark-theme-plazma, .dark-theme-svo, .dark-theme-space{
+    --bg-color: #1c243d;
+    --text-color: #e0e0e0;
+    --link-color: #ffffff;
+    --link-visited-color: #e0e0e0;
+    --link-hover-color: #80d4ff;
+    --btn-bg: #2d2d2d;
+    --btn-text: #e0e0e0;
+    --primary-btn-bg: #40a9ff;
+    --primary-btn-text: white;
+    --popup-color: rgb(59, 59, 59);
+    --spanhover-color: rgb(0, 0, 0);
+    --spanspashover-color: rgb(0, 0, 0);
+    --end-border: rgb(255, 255, 255);
+    --spas-border: rgb(255, 255, 255);
+    --bhover-backcolor: rgb(0, 0, 0);
+    --start-color: rgb(255, 255, 255);
+    --start-hover: rgb(0, 0, 0);
+
+}
+.light-theme-home{
+    --fon-home: url('WGawGoMM5QLEtMQtXjTDKR.jpg');
+    --sticky-block: rgba(203, 110, 79, 0.521);
+
+}
+
+.dark-theme-home{
+    --fon-home: url('extrahop-digital-advertising-growth.png');
+    --sticky-block: rgba(36, 36, 45, 0.744);
+}
+
+.light-theme-plazma{
+    --fon-home: url('Plasma.webp');
+    --sticky-block: rgba(192, 85, 85, 0.521);
+}
+
+.dark-theme-plazma{
+    --fon-home: url('180205174131-simulacion-avanzada-del-universo-00000005-full-169.webp');
+    --sticky-block: rgba(36, 38, 96, 0.467);
+}
+
+.light-theme-svo{
+    --fon-home: url('Galaxy-NGC-1559.jpg');
+    --sticky-block: rgba(52, 52, 52, 0.731);
+}
+
+.dark-theme-svo{
+    --fon-home: url('Bez_imeni_1_1742896167.jpg');
+    --sticky-block: rgba(26, 26, 26, 0.731);
+}
+
+.light-theme-space{
+    --fon-home: url('weit-entfernt-2300x1000-formatkey-jpg-w1920.jpg');
+    --sticky-block: rgba(135, 128, 98, 0.700);
+}
+
+.dark-theme-space{
+    --fon-home: url('Pulsar-Bow-Shock-Concept.jpg');
+    --sticky-block: rgba(26, 26, 26, 0.731);
+}
+
+
+/* Общие стили с использованием переменных */
+body {
+
+    color: var(--text-color);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    transition: background-image 0.5s ease, color 0.5s ease;
+    background-image: var(--fon-home);
+  background-size: cover;
+  background-repeat: no-repeat; 
+  background-attachment: fixed; 
+
+
+}
+::selection {
+  background-color: var(--link-color);
+  color: var(--spanhover-color);
+}
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+
+.theme-btn {
+    background: var(--btn-bg);
+    color: var(--btn-text);
+    border: 1px solid #ccc;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.theme-btn:hover {
+    background: #dcdcdc;
+}
+a#end{
+    text-decoration: none;
+    
+}
+a, a.start {
+    color: var(--link-color);
+    text-decoration: underline;
+    text-decoration-color: var(--link-color);
+    transition: text-decoration-color 1.0s ease, color 1.0s ease;
+    
+}
+.popup {
+    background:var(--popup-color);
+}
+a:visited {
+    color: var(--link-visited-color);
+}
+
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+    text-decoration-color: var(--link-color);
+  transition: text-decoration-color 1.0s ease, color 1.0s ease;
+}
+
+.action-btn, .primary-btn {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+span:hover{
+    background-color: var(--spanhover-color);
+}
+span#spas:hover{
+    background-color: var(--spanspashover-color);
+}
+#spisok1:hover, #spisok2:hover, b:hover{
+  background-color: var(--bhover-backcolor);
+}
+
+a.start, #end{
+    color: var(--start-color);
+}
+a.a{
+    margin-left: 15px;
+    margin-right: 15px;
+  border-radius:25px;
+  padding-left: 25px;
+  padding-right: 25px;
+}
+a.a:hover{
+    margin-left: 15px;
+    margin-right: 15px;
+  border-radius:25px;
+  padding-left: 25px;
+  padding-right: 25px;
+}
+.shapka{
+    color: var(--start-color);
+
+}
+
+.container {
+  height: auto; /* Для демонстрации прокрутки */
+}
+
+.sticky-block-high {
+  position: sticky;
+  top: 0; /* Прилипает к верху экрана */
+  background: var(--sticky-block);
+  height: 120px;
+  padding: 20px;
+  margin-top: -20px;
+  margin-left: -20px;
+  margin-right: -20px;
+}
+.pusto{
+  background-color: var(--sticky-block);
+}
+
+
+
+
+#themeToggle, .btn{
+    margin-left: 12%;
+    margin-top: 40px;
+    height: 35px;
+    font-size: 20px;
+    color: var(--link-color);
+    font-weight: bold;
+    background-color: var(--bhover-backcolor);
+    border-radius: 25px;
+}
+#themeToggle:hover, .btn:hover{
+    height: 70px;
+    background-color: var(--bhover-backcolor);
+    margin-top: 0px;
+  transition: transform 2s;
+}
+.sticky-block-low {
+  position: sticky;
+  bottom: 0; /* Прилипает к верху экрана */
+  background: var(--sticky-block);
+  height: 120px;
+  padding: 20px;
+  margin-top: -20px;
+  margin-left: -20px;
+  margin-right: -20px;
+}

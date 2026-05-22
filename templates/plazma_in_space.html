@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Плазма в космосе</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/dark_theme.css') }}">
+    <link rel="icon" type="image/x-icon" href="C:/projects/styles_of_SW/static/arts/favicon.ico">
+</head>
+<body>
+<div class="container">
+<div class="sticky-block-high"><button id="themeToggle"><a class="a">Переключить тему</a></button><button class="btn"><a class="a" href="{{ url_for('home') }}">На главную</a></button><button class="btn"><a class="a" href="{{ url_for('plazma') }}">К плазме</a></button><button class="btn"><a class="a" href="{{ url_for('history_of_plazma') }}">К истории</a></button></div>
+
+<div class="pusto">
+
+<div class="shapka_b">Плазма составляет около 95% массы видимой Вселенной. Из плазмы состоят все все звезды, <b><a href="#mez_star" class="button" class="start">межзвездные</a></b> и 
+    <b><a href="#mez_planet" class="button" class="start">межпланетные</a></b> среды, верхние слои планетных атмосфер, <b><a href="#tuman" class="button" class="start">туманности</a></b></div>
+<div class="shapka_c">Плазменная среда исключительно динамична, именно плазменные процессы управляют солнечной активностью и её следствиями, в частности, геомагнитной активностью на Земле. Тем самым поведение плазмы формирует 
+    <b><a href="#space_weather" class="button" class="start">космическую погоду</a></b>. Почему именно <b><a href="#weather" class="button" class="start">"погода"</a></b>?</div><div class="nevid"></div>
+
+<div class="shapka_d">В отличии от космоса на Земле плазма встречается редко. Её можно встретить в виде <b><a href="#plama" class="button" class="start">пламени</a></b>(пламя является крайне низкотемпературной плазмой), молнии и полярного сияния</div>
+
+<div class="plazmaprom">
+<span class="spas"><a  href="#plazma_in_electronik" class="button">Плазма в электронике</a></span>
+
+<span class="spas"><a href="#plazma_in_med" class="button">Плазма в медицине</a></span>
+
+<span class="spas"><a href="#plazma_in_prom" class="button">Плазма в обработке металлов</a></span></div>  
+
+
+<div id="mez_star" class="overlay"><div class="popup"  align="center"><h2>Межзвёздная среда</h2><a class="close" href="#">&times;</a><div class="content"><br>Вещество и поля, заполняющие межзвёздное пространство внутри галактик. 
+    Состоит из плазмы, пыли, межзвёздных электромагнитных полей, <b><a href="#space_ray1" class="button" class="start">космических лучей</a></b>, а также гипотетической тёмной матерей</div></div></div>
+
+<div id="space_ray1" class="overlay"><div class="popup"  align="center"><h2>Космические лучи</h2><a class="close" href="#">&times;</a><div class="content"><br>фотоны и ядра атомов, движущиеся с высокими энергиями в космическом пространстве.
+    <br><b><a href="#mez_star" class="button" class="start">Вернуться к межзвёдной среде</a></b></div></div></div>
+
+<div id="mez_planet" class="overlay"><div class="popup"  align="center"><h2>Межпланетная среда</h2><a class="close" href="#">&times;</a><div class="content"><br> вещество и поля, заполняющие пространство внутри звёздной системы от короны звезды до границ 
+    <b><a href="#gelio" class="button" class="start">гелиосферы</a></b> за исключением планет и тел звёздной системы. 
+    Межпланетная среда в основном включает <b><a href="#star_wind" class="button" class="start">солнечный ветер (ветер центральной звезды в звёздной системе)</a></b>, межпланетное магнитное поле, <b><a href="#space_ray2" class="button" class="start">космические лучи</a></b>, нейтральный газ, 
+    межпланетную пыль и электромагнитное излучение</div></div></div>
+
+<div id="gelio" class="overlay"><div class="popup"  align="center"><h2>Гелиосфера</h2><a class="close" href="#">&times;</a><div class="content"><br> область околосолнечного пространства, в которой плазма <b><a href="#star_wind" class="button" class="start">звёздного ветра</a></b> движется относительно Солнца со сверхзвуковой скоростью.
+    <br><b><a href="#mez_planet" class="button" class="start">Вернуться к межпланетной среде</a></b></div></div></div>
+
+<div id="star_wind" class="overlay"><div class="popup"  align="center"><h2>Звёздный ветер</h2><a class="close" href="#">&times;</a><div class="content"><br> расширяющуюся плазму <b><a href="#star_crown" class="button" class="start">солнечной короны</a></b>, заполняющую всю гелиосферу. 
+    Ветер центральной звезды состоит из электронов, протонов, альфа-частиц и других ионов солнечного происхождения, а также захваченных ионов, образовавшихся из нейтральной компоненты в результате взаимодействия с излучением.
+    <br><b><a href="#mez_planet" class="button" class="start">Вернуться к межпланетной среде</a></b></div></div></div>
+
+<div id="star_crown" class="overlay"><div class="popup"  align="center"><h2>Звёздная корона</h2><a class="close" href="#">&times;</a><div class="content"><br> внешняя часть атмосферы звезды. Состоит из плазмы. 
+    Зафиксировано несколько сотен звёзд с признаками звёздной короны. Наиболее изученной является корона Солнца. <br>Корона образуется из потоков энергии от поверхности звезды наружу. Плазма нагревается энергией, и может преодолеть гравитацию звезды в виде 
+    <b><a href="#star_wind" class="button" class="start">звёздного ветра.</a></b></div></div></div>
+
+<div id="space_ray2" class="overlay"><div class="popup"  align="center"><h2>Космические лучи</h2><a class="close" href="#">&times;</a><div class="content"><br>фотоны и ядра атомов, движущиеся с высокими энергиями в космическом пространстве.
+    <br><b><a href="#mez_planet" class="button" class="start">Вернуться к межпланетной среде</a></b></div></div></div>
+
+<div id="tuman" class="overlay"><div class="popup"  align="center"><h2>Туманность</h2><a class="close" href="#">&times;</a><div class="content"><br>Участок <b><a href="#mez_star1" class="button" class="start">межзвёздной среды</a></b> 
+    выделяищийся на общем фоне излучением, поглощением или рассеванием света.</div></div></div>
+
+<div id="space_weather" class="overlay"><div class="popup"  align="center"><h2>Космическая погода</h2><a class="close" href="#">&times;</a><div class="content"><br>совокупность явлений, происходящих в верхних слоях земной атмосферы. в ионосфере и околоземном космическом пространстве.</div></div></div>
+
+<div id="weather" class="overlay"><div class="popup"  align="center"><h2>Одна из причин имеет чисто внешний характер. В околоземном пространстве есть и свои бури, и штормы (магнитные и ионосферные), есть свои облака (серебристые, или мезосферные), есть свой ветер</h2><a class="close" href="#">&times;</a><div class="content"><br></div></div></div>
+
+<div id="plama" class="overlay"><div class="popup"  align="center"><h2>Пламя</h2><a class="close" href="#">&times;</a><div class="content"><br>Это исключительно видимая, светящаяся часть огня. Цвет пламени зависит от горящего материала и температуры.</div></div></div>
+
+<div id="photolitograf" class="overlay"><div class="popup"  align="center"><h2>Фотолитография</h2><a class="close" href="#">&times;</a><div class="content"><br>метод получения определённого рисунка на поверхности материала. 
+Суть процесса фотолитографии сводится к тому, что вначале на обрабатываемую поверхность наносится тонкая фоточувствительная полимерная плёнка (фоторезист). Затем эта плёнка засвечивается через фотошаблон с заданным рисунком. Далее проэкспонированные участки удаляются в проявителе.
+</div></div></div>
+
+<div id="plazma_in_med" class="overlay"><div class="popup"  align="center"><h2>Плазма в медицине</h2><a class="close" href="#">&times;</a><div class="content"><br>Современные контактные линзы нередко изготавливаются с использованием силикона. 
+    Они хорошо пропускают кислород и лучи света, держат форму и обладают другими свойствами, обеспечивающими комфорт носки. Но есть проблема — гидрофобность силикона. Материал отлично отталкивает воду. 
+    Поэтому, например, его используют в качестве герметика при ремонте санузлов. Однако поверхность глаза должна быть влажной: не просто так слезные железы вырабатывают в среднем от двух до четырех миллилитров жидкости за сутки. 
+    Силиконовые линзы быстро высушивали бы слизистую глаза. Чтобы этого избежать, производители стали использовать обработку низкотемпературной плазмой.
+</div></div></div>
+
+
+
+<div id="plazma_in_electronik" class="overlay"><div class="popup"  align="center"><h2>Плазма в медицине</h2><a class="close" href="#">&times;</a><div class="content"><br>Плазму активно используют в промышленности. Транзисторы на микроплатах создают особый рисунок. 
+    Этот рисунок изначально делали вручную, но с увеличением плотности транзисторов стало необходимо увеличить точность. Увеличения точности добились с помощью фотолитографии.
+    Именно в <b><a href="#photolitograf" class="button" class="start">фотолитографии</a></b> используется плазма для феноменальной точности работы(13,5 нанометра). Для сравнения, видимый свет обеспечивает точность 400-700 нанометров, а глубокий ультрафиолет 193 нанометра
+</div></div></div>
+
+<div id="plazma_in_prom" class="overlay"><div class="popup"  align="center"><h2>Плазма в обработке металлов</h2><a class="close" href="#">&times;</a><div class="content"><br>Плазменно-вакуумная технология позволяет наносить на сталь не только цинк, 
+    но и другие металлы: алюминий, хром, никель, титан. А если внести в процесс небольшие корректировки, можно получать би- и даже триметаллические покрытия. В расплавах технологи ограничены определенной концентрацией и особенностями смеси. 
+    Плазменная технология позволяет формировать новые защитные покрытия с уникальными свойствами.
+</div></div></div>
+
+<div id="mez_star1" class="overlay"><div class="popup"  align="center"><h2>Межзвёздная среда</h2><a class="close" href="#">&times;</a><div class="content"><br>Вещество и поля, заполняющие межзвёздное пространство внутри галактик. 
+    Состоит из плазмы, пыли, межзвёздных электромагнитных полей, <b><a href="#space_ray3" class="button" class="start">космических лучей</a></b>, а также гипотетической тёмной матерей<br><b><a href="#tuman" class="button" class="start">Вернуться к туманности</a></b></div></div></div>
+
+<div id="space_ray3" class="overlay"><div class="popup"  align="center"><h2>Космические лучи</h2><a class="close" href="#">&times;</a><div class="content"><br>фотоны и ядра атомов, движущиеся с высокими энергиями в космическом пространстве.
+    <br><b><a href="#mez_star1" class="button" class="start">Вернуться к межзвёдной среде</a></b></div></div></div>
+
+
+
+<div class="nevid"></div>
+<div class="nevid"></div>
+<div class="nevid"></div>
+<div class="nevid"></div>
+
+  </div>
+  
+</div>
+
+<script>document.addEventListener('DOMContentLoaded', function() {
+    const themeToggle = document.getElementById('themeToggle');
+
+    // Проверяем сохранённую тему в localStorage
+    const savedTheme = localStorage.getItem('site-theme-space');
+    if (savedTheme) {
+        document.body.className = savedTheme;
+    } else {
+        // Если темы нет в localStorage, проверяем предпочтения ОС
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.body.className = 'dark-theme-space';
+        }
+    }
+
+    // Обработчик клика для смены темы
+    themeToggle.addEventListener('click', function() {
+        if (document.body.classList.contains('light-theme-space')) {
+            document.body.classList.remove('light-theme-space');
+            document.body.classList.add('dark-theme-space');
+            localStorage.setItem('site-theme-space', 'dark-theme-space');
+        } else {
+            document.body.classList.remove('dark-theme-space');
+            document.body .classList.add('light-theme-space');
+            localStorage.setItem('site-theme-space', 'light-theme-space');
+        }
+    });
+    });</script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Плазма и её свойства</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/svo-va.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/dark_theme.css') }}">
+    <link rel="icon" type="image/x-icon" href="C:/projects/styles_of_SW/static/arts/favicon.ico">
+</head>
+<body>
+<div class="container">
+  <div class="sticky-block"><button id="themeToggle">Переключить тему</button><button class="btn"><a class="a" href="{{ url_for('home') }}">На главную</a></button><button class="btn"><a class="a" href="{{ url_for('plazma') }}">К плазме</a></button><button class="btn"><a class="a" href="{{ url_for('history_of_plazma') }}">К истории</a></button></div>
+  <div class="content"></div>
+
+    
+
+
+<div class="start"><div class="spisok5">
+<p>Свойства плазмы</p>
+<div id="spisok1_2_mod"><a  href="#kwazneitrl" id="spisok1" class="button">Квазинейтральность</a>
+<a href="#high_elctro" id="spisok2" class="button">Высокая электропроводность</a>
+<a href="#kollectiv" id="spisok2" class="button">Коллективность процессов</a></div></div></div>
+
+
+
+
+
+
+
+
+
+
+<div id="kwazneitrl" class="overlay"><div class="popup"  align="center"><h2>Квазинейтральность</h2><a class="close" href="#">&times;</a><div class="content">приблизительное равенство концентрации положительно и отрицательно заряженных частиц. При достаточно малых объемах (порядка <a href="#deb_rad" class="button">сферы дебаевского радиуса</a>) оно может нарушаться.</div></div></div>
+<div id="high_elctro" class="overlay"><div class="popup"  align="center"><h2>Высокая электропроводность</h2><a class="close" href="#">&times;</a><div class="content">Благодаря свободе частиц плазма обладает невероятной электропроводностью. Электропроводность плазмы будет напрямую зависеть от её температуры и степении <a href="#ionization" class="button" class="start">ионизации</a>.</div></div></div>
+<div id="deb_rad" class="overlay"><div class="popup"  align="center"><h2>Дебаевский радиус</h2><a class="close" href="#">&times;</a><div class="content">Расстояние, на которое распространяется действие электрического поля отдельного заряда в квазинейтральной среде<br><a  href="#kwazneitrl" class="button">Вернуться к квазинейтральности</a></div></div></div>
+<div id="ionization" class="overlay"><div class="popup"  align="center"><h2>Ионизация</h2><a class="close" href="#">&times;</a><div class="content">Процесс преобразования нейтральный атомов в ионы и образование свободных электронов<br><a href="#high_elctro" class="button">Вернуться к электропроводности</a></div></div></div>
+<div id="kollectiv" class="overlay"><div class="popup"  align="center"><h2>Коллективность процессов</h2><a class="close" href="#">&times;</a><dib class="content"></div></div></div>
+
+
+
+</div>
+
+
+<script>document.addEventListener('DOMContentLoaded', function() {
+    const themeToggle = document.getElementById('themeToggle');
+
+    // Проверяем сохранённую тему в localStorage
+    const savedTheme = localStorage.getItem('site-theme-svo');
+    if (savedTheme) {
+        document.body.className = savedTheme;
+    } else {
+        // Если темы нет в localStorage, проверяем предпочтения ОС
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.body.className = 'dark-theme-svo';
+        }
+    }
+
+    // Обработчик клика для смены темы
+    themeToggle.addEventListener('click', function() {
+        if (document.body.classList.contains('light-theme-svo')) {
+            document.body.classList.remove('light-theme-svo');
+            document.body.classList.add('dark-theme-svo');
+            localStorage.setItem('site-theme-svo', 'dark-theme-svo');
+        } else {
+            document.body.classList.remove('dark-theme-svo');
+            document.body .classList.add('light-theme-svo');
+            localStorage.setItem('site-theme-svo', 'light-theme-svo');
+        }
+    });
+    });</script>
+
+
+
+</body>

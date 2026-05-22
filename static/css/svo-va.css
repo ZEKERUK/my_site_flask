@@ -1,0 +1,89 @@
+.spisok5{
+
+  height: auto;
+  width: 500px;
+  background-color: rgb(145, 145, 145, 0.5);
+  margin-top: 5%;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 2%;
+  border-radius:35px;
+  font-size: 45px;
+  text-align: justify;
+  padding-bottom: 15px;
+  text-indent: 5%;
+}
+#spisok1, #spisok2{
+  background-color:rgb(88, 159, 154);
+  height: auto;
+  width: auto;
+
+  margin-top: 5%;
+  margin-left: 10px;
+  margin-right: 10px;
+  margin-bottom: 10%;
+  border-radius:10px;
+  font-size: 30px;
+  text-align: justify;
+  padding: 3px;
+  text-indent: 5%;
+}
+
+#spisok1_2_mod{
+  height: auto;
+  width: auto;
+  border: 4px solid rgb(255, 255, 255);
+  padding-left: 0px;
+  padding-right: 30px;
+}
+.start{
+  background-color:rgb(88, 159, 154, 0.3);
+  margin-top: 80px;
+  margin-left: auto;
+  margin-right: auto;
+  height:  auto;
+  width: 700px;
+  border-radius:25px;
+  padding: auto;
+}
+
+.overlay {
+    position:fixed;
+    top: 0; bottom: 0; left: 0; right: 0;
+    background: rgba(0, 0, 0, 0.450);
+    visibility: hidden;
+    opacity: 1;
+    transition: opacity 0.5s;
+    backdrop-filter: blur(5px);
+}
+/* Показываем окно при переходе по ссылке */
+.overlay:target {
+    visibility: visible;
+    opacity: 1;
+    z-index: 999;
+}
+/* Стили самого окна */
+.popup {
+
+    width: 800px;
+    padding: 20px;
+    border-radius: 10px;
+    position: relative;
+    margin: 10% auto;
+    font-size: 25px;
+}
+/* Кнопка закрытия */
+.close {
+    position: absolute;
+    top: 10px; right: 20px;
+    text-decoration: none;
+    color: #000000;
+    background-color: rgb(145, 145, 145);
+    width: 25px;
+}
+.close:hover{
+  color:rgb(255, 255, 255);
+  background-color: black;
+}
+
+

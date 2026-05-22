@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сайт-справочник</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/dark_theme.css') }}">
+    <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='css/favicon.ico') }}">
+
+</head>
+<body>
+
+<div class="container">
+  <div class="sticky-block-high"><button id="themeToggle" class="theme"><a class="a">Переключить тему</a></button><button class="btn"><a class="a" href="{{ url_for('plazma') }}">К плазме</a></button><button class="btn"><a class="a" href="{{ url_for('history_of_plazma') }}">К истории</a></button><button class="btn"><a class="a" href="{{ url_for('plazma_in_space') }}">Плазма в мире</a></button></div></div>
+
+<div class="pusto">
+    <div class="container" align="center">
+        <div  class="shapka">
+            <big><p align="center">Добро пожаловать, 
+        дорогой пользователь. Данный ресурс представляет собой сайт-справочник
+            </p></big>
+        </div>
+    </div>
+<div class="nevid"></div>
+
+<div class="spa">
+    <ul><a{
+    text-decoration: none;
+}>Выберите тему, которую хотели бы изучить подробнее:</a>
+        <li><a href="{{ url_for('plazma') }}" class="start"> Плазма, её разновидности и свойства </a><br></li>
+        <li><a href="{{ url_for('history_of_plazma') }}" class="start"> История плазмы </a></li>
+        <li><a href="{{ url_for('plazma_in_space')  }}" class="start"> Плазма в мире </a></li>
+</ul></div>
+
+<div class="nevid"></div>
+
+
+<div class="block">
+<big><p align="center">Источники:</p></big>
+<big><p align="center">1)ru.wikipedia.org</p>
+<p align="center">2) znanierussia</p>
+<p align="center">3)electricalschool.info</p>
+<p align="center">4)iki.cosmos.ru</p>
+<p align="center">5)kosmofizika.ru</p>
+<p align="center">6)hightech.fm</p>
+<p align="center">7)ipg.geospace.ru</p>
+<p align="center">8)elementy.ru</p>
+<p align="center">9)ruwiki.ru</p>
+<p align="center">10)studfile.net</p>
+<p align="center">11)digitalocean.ru</p>
+<p align="center">12)htmlbook.ru</p>
+<p align="center">13)developer.mozilla.org</p></big>
+</div>
+<div class="nevid">
+
+</div>
+
+
+<div id="end">
+    <a{
+    text-decoration: none;
+}>Проект выполнил<br>Соломахин Егор Алексеевич<br>Руководитель проекта:<br> Селиверстова Еленая Анатольевна</a></div>
+</div>
+
+
+<script>document.addEventListener('DOMContentLoaded', function() {
+    const themeToggle = document.getElementById('themeToggle');
+
+    // Проверяем сохранённую тему в localStorage
+    const savedTheme = localStorage.getItem('site-theme-home');
+    if (savedTheme) {
+        document.body.className = savedTheme;
+        document.body.className = savedTheme;
+    } else {
+        // Если темы нет в localStorage, проверяем предпочтения ОС
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.body.className = 'dark-theme-home';
+        }
+    }
+
+    // Обработчик клика для смены темы
+    themeToggle.addEventListener('click', function() {
+        if (document.body.classList.contains('light-theme-home')) {
+            document.body.classList.remove('light-theme-home');
+            document.body.classList.add('dark-theme-home');
+            localStorage.setItem('site-theme-home', 'dark-theme-home');
+        } else {
+            document.body.classList.remove('dark-theme-home');
+            document.body .classList.add('light-theme-home');
+            localStorage.setItem('site-theme-home', 'light-theme-home');
+        }
+    });
+});
+</script>
+
+</body>
+</html>
